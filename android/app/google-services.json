@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "764848988074",
+    "project_id": "wealth-can",
+    "storage_bucket": "wealth-can.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764848988074:android:71769d3409d682728c55d3",
+        "android_client_info": {
+          "package_name": "com.finpact360.wealthcan_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "764848988074-mog8htsdm9kdmm2fbt4csbog2fld2b4t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.finpact360.wealthcan_app",
+            "certificate_hash": "ecc5a527732e1b10a2731a48bcf5ca4a91cb7bf0"
+          }
+        },
+        {
+          "client_id": "764848988074-b65v6mu37dc7jp8lis896fk7fg287cm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC58jp7gOU4OFbzr4Oz8SzMKO9e5NXxHG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "764848988074-b65v6mu37dc7jp8lis896fk7fg287cm9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
